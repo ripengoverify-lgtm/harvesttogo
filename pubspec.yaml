@@ -1,0 +1,187 @@
+name: ripengo
+description: "A new Flutter project."
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fl_chart: ^0.66.0
+  intl: ^0.20.2
+  image_picker: ^1.2.0
+  http: ^1.4.0
+  mysql1: ^0.19.2
+  http_parser: ^4.1.2
+  url_launcher: ^6.3.2
+  
+  
+
+  permission_handler: ^11.4.0
+
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.2
+  path_provider: ^2.1.5
+
+  ffi: ^2.0.1
+  image: ^4.5.4
+  camera: ^0.11.2
+  flutter_slidable: ^4.0.1
+  tflite_flutter: ^0.11.0
+  provider: ^6.1.5+1
+  path: ^1.9.1
+  video_player: 2.4.10
+  flutter_local_notifications: ^18.0.1
+  data_table_2: ^2.6.0
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/logo2.png
+    - assets/scanner_icon.png
+    - assets/Untitled-1.png
+    - assets/bg.png
+    - assets/papaya.png
+    - assets/mango.png
+    - assets/banana.png
+    - assets/
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: fonts/Roboto-Black.ttf
+        - asset: fonts/Roboto-BlackItalic.ttf
+          style: italic
+        - asset: fonts/Roboto-Bold.ttf
+          weight: 700
+        - asset: fonts/Roboto-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: fonts/Roboto-ExtraBold.ttf
+          weight: 800
+        - asset: fonts/Roboto-ExtraBoldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: fonts/Roboto-ExtraLight.ttf
+          weight: 200
+        - asset: fonts/Roboto-ExtraLightItalic.ttf
+          weight: 200
+          style: italic
+        - asset: fonts/Roboto-Italic.ttf
+          style: italic
+        - asset: fonts/Roboto-Light.ttf
+          weight: 300
+        - asset: fonts/Roboto-LightItalic.ttf
+          weight: 300
+          style: italic
+        - asset: fonts/Roboto-Medium.ttf
+          weight: 500
+        - asset: fonts/Roboto-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: fonts/Roboto-Regular.ttf
+        - asset: fonts/Roboto-SemiBold.ttf
+          weight: 600
+        - asset: fonts/Roboto-SemiBoldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: fonts/Roboto-Thin.ttf
+          weight: 100
+        - asset: fonts/Roboto-ThinItalic.ttf
+          weight: 100
+          style: italic
+    - family: Roboto Condensed
+      fonts:
+        - asset: fonts/Roboto_Condensed-Black.ttf
+        - asset: fonts/Roboto_Condensed-BlackItalic.ttf
+          style: italic
+        - asset: fonts/Roboto_Condensed-Bold.ttf
+          weight: 700
+        - asset: fonts/Roboto_Condensed-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: fonts/Roboto_Condensed-ExtraBold.ttf
+          weight: 800
+        - asset: fonts/Roboto_Condensed-ExtraBoldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: fonts/Roboto_Condensed-ExtraLight.ttf
+          weight: 200
+        - asset: fonts/Roboto_Condensed-ExtraLightItalic.ttf
+          weight: 200
+          style: italic
+        - asset: fonts/Roboto_Condensed-Italic.ttf
+          style: italic
+        - asset: fonts/Roboto_Condensed-Light.ttf
+          weight: 300
+        - asset: fonts/Roboto_Condensed-LightItalic.ttf
+          weight: 300
+          style: italic
+        - asset: fonts/Roboto_Condensed-Medium.ttf
+          weight: 500
+        - asset: fonts/Roboto_Condensed-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: fonts/Roboto_Condensed-Regular.ttf
+        - asset: fonts/Roboto_Condensed-SemiBold.ttf
+          weight: 600
+        - asset: fonts/Roboto_Condensed-SemiBoldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: fonts/Roboto_Condensed-Thin.ttf
+          weight: 100
+        - asset: fonts/Roboto_Condensed-ThinItalic.ttf
+          weight: 100
+          style: italic
+    - family: Roboto SemiCondensed
+      fonts:
+        - asset: fonts/Roboto_SemiCondensed-Black.ttf
+        - asset: fonts/Roboto_SemiCondensed-BlackItalic.ttf
+          style: italic
+        - asset: fonts/Roboto_SemiCondensed-Bold.ttf
+          weight: 700
+        - asset: fonts/Roboto_SemiCondensed-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: fonts/Roboto_SemiCondensed-ExtraBold.ttf
+          weight: 800
+        - asset: fonts/Roboto_SemiCondensed-ExtraBoldItalic.ttf
+          weight: 800
+          style: italic
+        - asset: fonts/Roboto_SemiCondensed-ExtraLight.ttf
+          weight: 200
+        - asset: fonts/Roboto_SemiCondensed-ExtraLightItalic.ttf
+          weight: 200
+          style: italic
+        - asset: fonts/Roboto_SemiCondensed-Italic.ttf
+          style: italic
+        - asset: fonts/Roboto_SemiCondensed-Light.ttf
+          weight: 300
+        - asset: fonts/Roboto_SemiCondensed-LightItalic.ttf
+          weight: 300
+          style: italic
+        - asset: fonts/Roboto_SemiCondensed-Medium.ttf
+          weight: 500
+        - asset: fonts/Roboto_SemiCondensed-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: fonts/Roboto_SemiCondensed-Regular.ttf
+        - asset: fonts/Roboto_SemiCondensed-SemiBold.ttf
+          weight: 600
+        - asset: fonts/Roboto_SemiCondensed-SemiBoldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: fonts/Roboto_SemiCondensed-Thin.ttf
+          weight: 100
+        - asset: fonts/Roboto_SemiCondensed-ThinItalic.ttf
+          weight: 100
+          style: italic

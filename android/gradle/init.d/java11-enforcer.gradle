@@ -1,0 +1,36 @@
+// Global Java 11 enforcer for all projects
+allprojects {
+    afterEvaluate { project ->
+        if (project.hasProperty('android')) {
+            project.android {
+                compileOptions {
+                    sourceCompatibility JavaVersion.VERSION_11
+                    targetCompatibility JavaVersion.VERSION_11
+                }
+            }
+        }
+        
+        project.tasks.withType(JavaCompile) { task ->
+            task.sourceCompatibility = "11"
+            task.targetCompatibility = "11"
+            task.options.compilerArgs += [
+                "-Xlint:-options",
+                "-Xlint:-deprecation", 
+                "-Xlint:-unchecked",
+                "-Xlint:-rawtypes",
+                "-Xlint:-serial",
+                "-nowarn"
+            ]
+            // Set encoding to avoid encoding warnings
+            task.options.encoding = "UTF-8"
+            // Suppress warnings for external libraries
+            task.options.warnings = false
+        }
+        
+        project.tasks.withType(org.jetbrains.kotlin.gradle.tasks.KotlinCompile) { task ->
+            task.kotlinOptions {
+                jvmTarget = "11"
+            }
+        }
+    }
+}
